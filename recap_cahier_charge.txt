@@ -1,0 +1,36 @@
+fichier appelé par terminal, avec en option : nombre de paires N , lien des fichiers a fusionner + delimiter, nom de la couche.geojson. 
+
+output : fichier geojson selon l'input et un fichier output résumé de l'opération. log_couche.txt
+
+
+
+def import() 
+	gerer les input -> nombre d'input /(verifier l'encodage, verifier si le fichier est complet, delimiter) 
+	vérifier si le nombre de fichier est pair
+
+def pairer fichier 
+	pairer le json avec csv selon le code communal
+
+def traitement() par boucle
+	joindre les parcelles
+	parcelles : liste de listes (gerer les multipropriétaires)
+	owner = TO_LOWER_f() liste des proprio ( ET homonymes ??)
+	fusion des fichiers 
+	return = parcelles, owner
+	
+	
+def log_retour()
+	date
+	fichiers fusionnés
+	le nombre de parcelles traitées, 
+	le nombre de propriétaires traités,
+	les incohérences cadastre/mairie et mairie/cadastre
+	(temps de traitement, nombre de lignes traitées) 
+
+def write(X)
+	ecrire outputs txt = log_retour(X)
+	
+
+
+
+	
