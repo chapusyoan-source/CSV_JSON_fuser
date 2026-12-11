@@ -18,7 +18,10 @@ def traitement() par boucle
 	fusion des fichiers 
 	return = parcelles, owner
 	
-	
+
+def convertir code postal
+	passer du format csv au format json dans le fichier csv
+
 def log_retour()
 	date
 	fichiers fusionnés
@@ -31,6 +34,5 @@ def write(X)
 	ecrire outputs txt = log_retour(X)
 	
 
-
-
-	
+07303 A 1
+072210000A0003
